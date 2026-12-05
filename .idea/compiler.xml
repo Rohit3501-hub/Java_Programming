@@ -2,7 +2,7 @@
 <project version="4">
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
-      <module name="Test 29-07 inheritance polymorphism" options="--add-modules jdk.internal.opt" />
+      <module name="Test 29-07 inheritance polymorphism" options="--add-modules jdk.internal.opt --add-exports jdk.internal.opt/jdk.internal.joptsimple.internal=ALL-UNNAMED" />
     </option>
   </component>
 </project>

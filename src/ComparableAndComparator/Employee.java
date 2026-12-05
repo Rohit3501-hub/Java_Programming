@@ -6,7 +6,7 @@ public class Employee implements Comparable<Employee> {
     private double salary;
     private String department;
 
-    public Employee(int id, String name, double salary, String department) {
+    public Employee(int id, String name, double Salary) {
         this.id = id;
         this.name = name;
         this.salary = salary;
@@ -33,7 +33,7 @@ public class Employee implements Comparable<Employee> {
         return salary;
     }
 
-    public void setSalary(double salary) {
+    public void setSalary(double Salary) {
         this.salary = salary;
     }
 

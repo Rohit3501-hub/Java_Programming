@@ -64,6 +64,8 @@ public class Customer {
                 "\nEmail id :" + email +
                 "\nAddress :" + address
         );
+
+        System.out.println("===============================");
     }
 
 

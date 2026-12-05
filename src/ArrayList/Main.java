@@ -29,6 +29,9 @@ public class Main {
                 while (li.hasPrevious()) {
                         Employee employee = li.previous();
                         System.out.println(employee);
+                        // list<employee> list = new ArrayList<>();
                 }
+
+
         }
 }

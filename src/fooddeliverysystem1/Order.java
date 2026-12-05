@@ -26,14 +26,17 @@ public abstract class Order {
     }
 
     public void setCustomerName(String customerName) {
+
         this.customerName = customerName;
     }
 
     public String getRestaurantName() {
+
         return RestaurantName;
     }
 
     public void setRestaurantName(String restaurantName) {
+
         RestaurantName = restaurantName;
     }
 
@@ -42,6 +45,7 @@ public abstract class Order {
     }
 
     public void setQuantity(int quantity) {
+
         this.quantity = quantity;
     }
 

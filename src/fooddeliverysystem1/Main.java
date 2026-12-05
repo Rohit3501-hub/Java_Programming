@@ -4,7 +4,6 @@ public class Main {
     public static void main(String[] args) {
           VegOrder vegOrder = new VegOrder(101, "Rohit", "BABA", 2,150);
 
-
           DessertOrder dessertOrder = new DessertOrder(201, "Ajay", "RAJ sHREE", 1,100);
 
             Order [] orders={vegOrder,dessertOrder};

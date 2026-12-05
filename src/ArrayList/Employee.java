@@ -15,10 +15,13 @@ public class Employee {
     }
 
     public int getId() {
+
+
         return id;
     }
 
     public void setId(int id) {
+
         this.id = id;
     }
 
@@ -26,7 +29,7 @@ public class Employee {
         return name;
     }
 
-    public void setName(String name) {
+    public void setName(String name)     {
         this.name = name;
     }
 
@@ -35,10 +38,12 @@ public class Employee {
     }
 
     public void setSalary(double salary) {
+
         this.salary = salary;
     }
 
     public String getDepartment() {
+
         return department;
     }
 

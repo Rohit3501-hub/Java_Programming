@@ -11,6 +11,7 @@ public class VegOrder extends Order{
 
     @Override
     public void prepare() {
+
         System.out.println("VegOrder Prepare..");
     }
 
