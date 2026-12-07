@@ -17,24 +17,22 @@ public class test {
 
         //for (StreamDemo emp : employeeList)
 
-                  employeeList.stream()
-                    .filter(e -> e.getSalary() >= 10000)
-                          .skip(1)
-                    .map(e -> e.getName())
-                   .forEach(name  -> System.out.println(name));
+        employeeList.stream()
+                .filter(e -> e.getSalary() >= 10000)
+                .skip(1)
+                .map(e -> e.getName())
+                .forEach(name -> System.out.println(name));
 
 
     }
 
 
 
-//
 //        List<Integer> list = Arrays.asList(60,20,30,40,50,10);
 //
 //        list.stream()
 //                .sorted()
 //                .forEach(e-> System.out.println(e));
-
 
 
 //
@@ -44,9 +42,7 @@ public class test {
 //                .forEach(e-> System.out.println(e));
 
 
-
-
-    }
+}
 
 
 
