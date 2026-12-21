@@ -1,4 +1,4 @@
-package ArrayList;
+package Collection_Framework.ArrayList;
 
 import java.util.ArrayList;
 import java.util.Arrays;

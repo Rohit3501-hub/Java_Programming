@@ -1,10 +1,8 @@
-package ArrayList;
+package Collection_Framework.ArrayList;
 
 
-import java.lang.reflect.Array;
 import java.util.ArrayList;
 import java.util.Iterator;
-import java.util.List;
 import java.util.ListIterator;
 
 
@@ -29,7 +27,7 @@ public class Main {
                 while (li.hasPrevious()) {
                         Employee employee = li.previous();
                         System.out.println(employee);
-                        // list<employee> list = new ArrayList<>();
+                        // list<employee> list = new Collection_Framework.ArrayList<>();
                 }
 
 
