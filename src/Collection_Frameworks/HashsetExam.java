@@ -15,7 +15,7 @@ public class HashsetExam {
         Set<Integer> ths = new TreeSet<>();
 
 
-        // HashSet List.
+        // HashSetDemo List.
         hs.add(10);
         hs.add(30);
         hs.add(20);
@@ -44,8 +44,8 @@ public class HashsetExam {
 
 
 
-        System.out.println("HashSet :- " + hs);
-        System.out.println("Linked HashSet :- "+ lhs);
+        System.out.println("HashSetDemo :- " + hs);
+        System.out.println("Linked HashSetDemo :- "+ lhs);
         System.out.println("TreeSet :- " +ths);
 
 
